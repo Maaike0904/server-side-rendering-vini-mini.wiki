@@ -1,5 +1,5 @@
 * Analyseren 
 * Ontwerpen
-** Bouwen
-** Integreren
-** Testen
+* Bouwen
+* Integreren
+* Testen
