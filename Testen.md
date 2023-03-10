@@ -7,9 +7,9 @@ Zo zag de pagina eruit waar iedereen op heeft gereviewd:
 <img width="1421" alt="Scherm­afbeelding 2023-03-10 om 11 21 57" src="https://user-images.githubusercontent.com/112861144/224291326-5319ae7a-d65f-4e35-853b-4f64b69fbe4a.png">
 
 Bekijk [hier](https://github.com/Maaike0904/server-side-rendering-vini-mini/issues) de issues die iedereen heeft ingeschoten.
-Issues die ik bij Zenit heb gegeven: https://github.com/zenitba/server-side-rendering/issues
-Issues die ik bij Nazneen heb gegeven: 
-Issues die ik bij Roelie heb gegeven: https://github.com/r20222/server-side-rendering/issues
+* Issues die ik bij Zenit heb gegeven: https://github.com/zenitba/server-side-rendering/issues
+* Issues die ik bij Nazneen heb gegeven: 
+* Issues die ik bij Roelie heb gegeven: https://github.com/r20222/server-side-rendering/issues
 
 Wat ik van deze sprint review heb geleerd:
 
