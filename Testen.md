@@ -4,3 +4,4 @@ We hebben een teamcall opgestart
 We zijn als eerst een lijst gaan maken met welke best practices we hebben geleerd. Bekijk dit hier:
 
 Bekijk hier de issues die iedereen heeft ingeschoten:
+
