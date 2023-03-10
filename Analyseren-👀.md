@@ -7,7 +7,7 @@ Ik heb eerst bekeken welke user story's er zijn:
 > #12 Als ouder wil ik in mijn agenda het stappenplan kunnen bekijken, zodat ik weet op welke dag ik een supplement voor een allergie moet geven
 
 ***
-Ik heb gekozen voor de User story: #12 Als ouder wil ik in mijn agenda het stappenplan kunnen bekijken, zodat ik weet op welke dag ik een supplement voor een allergie moet geven
+Ik heb gekozen voor de User story: _#12 Als ouder wil ik in mijn agenda het stappenplan kunnen bekijken, zodat ik weet op welke dag ik een supplement voor een allergie moet geven_
 
 Daarna heb ik mijn user story duidelijk opgeschreven waar ik deze periode aan ga werken.
 
