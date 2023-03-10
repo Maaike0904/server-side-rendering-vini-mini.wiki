@@ -10,3 +10,6 @@ Bekijk [hier](https://github.com/Maaike0904/server-side-rendering-vini-mini/issu
 Issues die ik bij Zenit heb gegeven: https://github.com/zenitba/server-side-rendering/issues
 Issues die ik bij Nazneen heb gegeven: 
 Issues die ik bij Roelie heb gegeven: https://github.com/r20222/server-side-rendering/issues
+
+Wat ik van deze sprint review heb geleerd:
+
