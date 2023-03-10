@@ -1,5 +1,6 @@
 Lijst met best practices die we hebben geleerd in sprint 1:
-_** Analyseren:**_
+
+_**Analyseren:**_
 * Debriefing schrijven
 
 _** Ontwerpen:**_
