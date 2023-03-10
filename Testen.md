@@ -3,5 +3,5 @@ We hebben een teamcall opgestart
 <img width="1036" alt="Scherm­afbeelding 2023-03-10 om 10 43 14" src="https://user-images.githubusercontent.com/112861144/224290227-494d8b37-66d6-4a64-bf45-9448142cb927.png">
 We zijn als eerst een lijst gaan maken met welke best practices we hebben geleerd. Bekijk dit hier:
 
-Bekijk hier de issues die iedereen heeft ingeschoten:
+Bekijk [hier](https://github.com/Maaike0904/server-side-rendering-vini-mini/issues) de issues die iedereen heeft ingeschoten.
 
