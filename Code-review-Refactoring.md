@@ -1,4 +1,4 @@
-lijst met best practices die we hebben geleerd in sprint 1:
+Lijst met best practices die we hebben geleerd in sprint 1:
  - DRY > Bouwen
  - Custom properties > Bouwen (root, var)
  - Comments > Bouwen
