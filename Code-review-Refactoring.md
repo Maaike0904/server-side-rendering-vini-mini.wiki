@@ -10,8 +10,16 @@ lijst met best practices die we hebben geleerd in sprint 1:
  - Figma > Ontwerpen
  - Dialog > Bouwen
  - Wireflows > Ontwerpen
- - Visuele hierarchie (typografie) > Ontwerpen
+ - Visuele hiërarchie (typografie) > Ontwerpen
  - Debriefing schrijven > Analyseren
  - Classes combineren > Bouwen
  - Rem, em > Bouwen
+ - User test - scenario's schrijven > Testen
+ - Lightroom test > Testen
+ - WCAG test > Testen
+ - Handmatige test > Testen
+ - Visual thinking (schetsen met charley)- Ontwerpen
+ - Link aanmaken in Github Pages - Integreren
+ - Html bestanden combineren met elkaar (medestudenten Vini Mini) - Integreren
+
 
