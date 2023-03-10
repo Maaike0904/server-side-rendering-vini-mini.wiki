@@ -12,4 +12,4 @@ Bekijk [hier](https://github.com/Maaike0904/server-side-rendering-vini-mini/issu
 * Issues die ik bij Roelie heb gegeven: https://github.com/r20222/server-side-rendering/issues
 
 Wat ik van deze sprint review heb geleerd:
-Dat ik ook binnen div's lijsten kan maken van opgesomde dingen.
+Dat ik ook van div's lijsten kan maken van opgesomde dingen.
