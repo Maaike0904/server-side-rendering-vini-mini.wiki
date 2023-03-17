@@ -2,3 +2,4 @@ Ik heb een schets gemaakt met waar alles moet komen te staan, en ik heb alvast d
 
 ![WhatsApp Image 2023-03-08 at 12 07 39](https://user-images.githubusercontent.com/112861144/223697575-5b5eb1d8-37df-4b9a-810c-fb2cc55085f2.jpeg)
 Hierna wilde ik een overzicht maken voor de pagina's, maar ik raakte in de war. Ik wist eigenlijk nog niet goed welke pagina's ik precies wilde in mijn navigatie. Hier heb ik dus nog even mee gepuzzeld. 
+![WhatsApp Image 2023-03-17 at 11 13 59](https://user-images.githubusercontent.com/112861144/225876505-5cb6c47a-da21-4523-af5c-08aabbcb8e58.jpeg)
